@@ -21,7 +21,7 @@ jobs:
           channel: stable
 
       - name: Create Android files
-        run: flutter create --platforms=android --org com.petdiary .
+        run: flutter create --platforms=android --org com.petdiary --project-name petdiary .
 
       - name: Get packages
         run: flutter pub get
